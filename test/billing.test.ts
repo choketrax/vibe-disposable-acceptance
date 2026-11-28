@@ -11,4 +11,8 @@ describe('Zero Idle Compute Billing Engine', () => {
 		const units = calculateBillingUnits(0, 0.00001);
 		expect(units).toBe(0);
 	});
+
+	it('throws RangeError on negative execution duration', () => {
+		expect(() => calculateBillingUnits(-500, 0.00001)).toThrow('activeMilliseconds cannot be negative');
+	});
 });
