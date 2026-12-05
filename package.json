@@ -8,9 +8,7 @@
     "build": "bun build index.ts --outdir dist"
   },
   "devDependencies": {
-    "@types/bun": "latest"
-  },
-  "peerDependencies": {
-    "typescript": "^7"
+    "@types/bun": "latest",
+    "typescript": "latest"
   }
 }
