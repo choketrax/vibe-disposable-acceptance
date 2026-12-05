@@ -4,7 +4,8 @@
   "type": "module",
   "private": true,
   "scripts": {
-    "typecheck": "bun check"
+    "typecheck": "bun x tsc --noEmit",
+    "build": "bun build index.ts --outdir dist"
   },
   "devDependencies": {
     "@types/bun": "latest"
